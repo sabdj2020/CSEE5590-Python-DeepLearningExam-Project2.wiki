@@ -12,20 +12,16 @@ Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 ### Step 1: Include necessary libraries 
 ![](https://user-images.githubusercontent.com/66711016/88858831-3c119c80-d1be-11ea-82f3-0f708b390091.jpg)
 
-### Step 2:
-Retrieve data, encode the data so it can be used in a machine learning model, assign values for necessary variables, Tokenize the data, apply train_test_split, and pad all the tokens.
+### Step 2: Retrieve data, encode the data so it can be used in a machine learning model, assign values for necessary variables, Tokenize the data, apply train_test_split, and pad all the tokens.
 ![](https://user-images.githubusercontent.com/66711016/88858833-3c119c80-d1be-11ea-9330-0c44114cf52e.jpg)
 
-### Step 3:
-Fit the tokenized data, and build the model. The embedding layer is necessary in order to fit the LSTM.
+### Step 3: Fit the tokenized data, and build the model. The embedding layer is necessary in order to fit the LSTM.
 ![](https://user-images.githubusercontent.com/66711016/88858834-3caa3300-d1be-11ea-9231-196183cf6c6a.jpg)
 
-### Step 4:
-Compile the model, fit the model to the history object, and evaluate the loss/accuracy. (I also printed the keys for the history object to be thorough)
+### Step 4: Compile the model, fit the model to the history object, and evaluate the loss/accuracy. (I also printed the keys for the history object to be thorough)
 ![](https://user-images.githubusercontent.com/66711016/88858835-3caa3300-d1be-11ea-9cde-f8540bd6f811.jpg)
 
-### Step 5: 
-Plot the loss and accuracy. I see overfitting. To handle overfitting in the future, add more drop out layers and make the networks capacity smaller.
+### Step 5:  Plot the loss and accuracy. I see overfitting. To handle overfitting in the future, add more drop out layers and make the networks capacity smaller.
 ![](https://user-images.githubusercontent.com/66711016/88858836-3caa3300-d1be-11ea-8957-02eff50ccaf4.jpg)
 ![](https://user-images.githubusercontent.com/66711016/88860119-bb07d480-d1c0-11ea-884e-8e0a23204452.jpg)
 ![](https://user-images.githubusercontent.com/66711016/88860117-bb07d480-d1c0-11ea-8a6a-4f0484c33f06.jpg)
