@@ -2,7 +2,7 @@ Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 
 # Question #1:
 
-## Task:  
+## Task:  Implement text classification on the review’s sentiment dataset using CNN model.
 
 
 # Question #2:
@@ -30,16 +30,15 @@ Plot the loss and accuracy.
 
 # Question #3:
 
-## Task: 
+## Task: Implement image classification with CNN model, using one of the below datasets.
 
 # Question #4:
 
-## Task: 
-
+## Task: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines a.Pass a sample headline or word to the model and predict the generated headline.
 
 # Question #5:
 
-## Task: 
+## Task: Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data.
 
 
 
