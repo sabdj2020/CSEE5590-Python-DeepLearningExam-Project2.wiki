@@ -27,6 +27,8 @@ Compile the model, fit the model to the history object, and evaluate the loss/ac
 ### Step 5: 
 Plot the loss and accuracy.
 ![](https://user-images.githubusercontent.com/66711016/88858836-3caa3300-d1be-11ea-8957-02eff50ccaf4.jpg)
+![](https://user-images.githubusercontent.com/66711016/88860119-bb07d480-d1c0-11ea-884e-8e0a23204452.jpg)
+![](https://user-images.githubusercontent.com/66711016/88860117-bb07d480-d1c0-11ea-8a6a-4f0484c33f06.jpg)
 
 # Question #3:
 
@@ -39,6 +41,8 @@ Plot the loss and accuracy.
 # Question #5:
 
 ## Task: Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data.
+
+
 
 
 
