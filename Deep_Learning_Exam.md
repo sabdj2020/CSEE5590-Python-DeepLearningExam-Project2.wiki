@@ -1,5 +1,8 @@
 Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 
+# Question #1:
+
+## Task:  
 
 
 # Question #2:
@@ -24,4 +27,20 @@ Compile the model, fit the model to the history object, and evaluate the loss/ac
 ### Step 5: 
 Plot the loss and accuracy.
 ![](https://user-images.githubusercontent.com/66711016/88858836-3caa3300-d1be-11ea-8957-02eff50ccaf4.jpg)
+
+# Question #3:
+
+## Task: 
+
+# Question #4:
+
+## Task: 
+
+
+# Question #5:
+
+## Task: 
+
+
+
 
