@@ -92,6 +92,32 @@ We used a plain CNN model without dropping out features.
 
 ## Task: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines a.Pass a sample headline or word to the model and predict the generated headline.
 
+
+Step1: Combine the article datasets
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.42.18%20PM.png)
+
+Step2: Clean the data. Getting rid of punctuation and unnecessary data.
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.42.50%20PM.png) 
+
+This is what the cleaned data looks like.
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.43.02%20PM.png)
+
+Step3: Encode and tokenize the data.
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.43.10%20PM.png) 
+
+Step4: This is the LSTM model.
+![]( https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.43.27%20PM.png)
+
+
+Step5: Test the headline generator
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p4/images/Screen%20Shot%202020-07-29%20at%209.43.42%20PM.png)
+
+
 # Question #5:
 
 ## Task: Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data.
