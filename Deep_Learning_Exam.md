@@ -30,6 +30,12 @@ Since we do have target values in the train dataset, we need to create another d
 
 
 ### b. Plot loss of the model and report if you see any overfitting problem
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/ValAccuracy_Model_1.png)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/Model_1_Evaluation.JPG)
+
+
 ### c. What techniques you can apply to fix overfitting model
 
 # Question #2:
