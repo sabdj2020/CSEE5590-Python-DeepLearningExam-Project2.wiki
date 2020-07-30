@@ -108,6 +108,66 @@ We used a plain CNN model without dropping out features.
 
 ## Task: Implement image classification with CNN model, using one of the below datasets.
 
+### Import Libraries
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/1.JPG)
+
+### path where stored the images of each Class and path where to store the resized images
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/2.JPG)
+
+### Data Augmentation
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/3.JPG)
+
+###  copy and paste images of each class into a new folder(resized_img) after resizing all images of each class
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/4.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/5.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/6.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/6.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/7.JPG)
+
+### Open one image in the new resized file and store it into array
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/8.JPG)
+
+### Open each image in the new resized file and store it into matrix after flatten it into one row
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/9.JPG)
+
+### create a label which will contain number of samples and classes
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/10.JPG)
+
+### Shuffle inorder to make our system more stable 
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/11.JPG)
+
+### show one of the data with dimensions given
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/12.JPG)
+
+### split data into train and test
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/13.JPG)
+
+### Reshape and Scale data
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/14.JPG)
+
+### make the target Numerical
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/15.JPG)
+
+### Create a Sequential Model and compile it
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/16.JPG)
+### Fit the model
+```python
+model.fit(x_train, y_train, batch_size = batch_size,epochs = 10,
+          validation_data=(x_test, y_test))
+
+```
+### Save the model and load it, Predict on one test image
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/17.JPG)
+
+
 # Question #4:
 
 ## Task: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines a.Pass a sample headline or word to the model and predict the generated headline.
