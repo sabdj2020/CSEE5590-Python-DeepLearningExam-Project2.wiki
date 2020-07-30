@@ -124,6 +124,22 @@ Step5: Test the headline generator
 
 ## Task: Apply  Autoencoder  on  the Cifar_10 dataset and  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data.
 
+step1: This is the autoencoded data.
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p5/images/Screen%20Shot%202020-07-29%20at%2010.27.53%20PM.png)
+
+step2: This is the PCA data
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p5/images/Screen%20Shot%202020-07-29%20at%2010.28.39%20PM.png)
+
+step3:The data was split the same way in both programs
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p5/images/Screen%20Shot%202020-07-29%20at%2010.28.00%20PM.png)
+
+step4: Here is the model used for both PCA adn autoencoding
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/p5/images/Screen%20Shot%202020-07-29%20at%2010.28.05%20PM.png)
+
+Unfortunately, I could not get this model to run properly on my PC. Whenever I would run it on both programs it would get stuck on epoch one batch 2. I am not sure if this was a PC problem or I problem with my model. I am assuming that it is the latter. Sorry, for the incompleteness.
 
 
 
