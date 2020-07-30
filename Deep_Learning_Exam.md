@@ -107,6 +107,13 @@ We used a plain CNN model without dropping out features.
 # Question #3:
 
 ## Task: Implement image classification with CNN model, using one of the below datasets.
+* Report your classification result with and without doing scaling
+* Save the model and then predict on one of the test data. Report the prediction and check if it has been predicted correctly or not
+
+
+[Data Set Used](https://www.kaggle.com/prasunroy/natural-images)
+
+[Source Code](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/tree/master/exam2)
 
 ### Import Libraries
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/1.JPG)
