@@ -1,4 +1,4 @@
-Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
+<br><br><br><br><br><br><br><br><br>
 
 ## Contributors
 1. Name: Mehmet Acikgoz 
