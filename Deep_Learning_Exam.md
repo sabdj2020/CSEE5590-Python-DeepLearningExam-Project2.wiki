@@ -39,6 +39,10 @@ We used a plain CNN model without dropping out features.
 
 ### c. What techniques you can apply to fix overfitting model
 
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/ValAccuracy_Model_2.png)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/Model_2_Evaluation.JPG)
+
 # Question #2:
 
 ## Task: Implement text classification on the 20news_group datasetusing LSTM model.  
