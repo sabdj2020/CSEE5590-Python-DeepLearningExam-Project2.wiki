@@ -3,6 +3,9 @@ Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 # Question #1:
 
 ## Task:  Implement text classification on the review’s sentiment dataset using CNN model.
+
+[Source code : ](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/SourceCode/Question1.ipynb)
+
 After we import the necessary libraries, we load the dataset. The dataset used in the question are train and test dataset. 
 We only loaded the related columns from  both files as in the followings.
 
