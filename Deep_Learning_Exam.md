@@ -21,6 +21,7 @@ Since we do have target values in the train dataset, we need to create another d
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/preprocessing_text.JPG)
 
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
+We used a plain CNN model without dropping out features.
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_NoDropOut.JPG)
 
