@@ -236,6 +236,10 @@ Unfortunately, I could not get this model to run properly on my PC. Whenever I w
 ## References:
 * https://www.kaggle.com/nafisur/keras-models-lstm-cnn-gru-bidirectional-glove 
 * https://www.kaggle.com/antmarakis/cnn-baseline-model
+* https://www.youtube.com/watch?v=2pQOXjpO_u0&t=850s
+* https://www.youtube.com/watch?v=hb5hoDMcmeE
+* https://www.youtube.com/watch?v=5mDYijMfSzs
+* https://medium.com/nybles/create-your-first-image-recognition-classifier-using-cnn-keras-and-tensorflow-backend-6eaab98d14dd
 
 
 
