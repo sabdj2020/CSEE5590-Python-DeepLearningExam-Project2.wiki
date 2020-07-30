@@ -14,6 +14,8 @@ Loading the test dataset and cleaning the reviews in both train and test dataset
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/load_data_3.JPG)
 
+Since we do have target values in the train dataset, we need to create another dataset for validation. So, taking 20 % of the train dataset as validation set will help us to evaluate the model. 
+
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/split_train_test.JPG)
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/preprocessing_text.JPG)
