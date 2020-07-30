@@ -39,6 +39,12 @@ We used a plain CNN model without dropping out features.
 
 ### c. What techniques you can apply to fix overfitting model
 
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_WithDropOut.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_2.png)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/History_Model_2.JPG)
+
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/ValAccuracy_Model_2.png)
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/Model_2_Evaluation.JPG)
