@@ -14,6 +14,10 @@ Loading the test dataset and cleaning the reviews in both train and test dataset
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/load_data_3.JPG)
 
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/split_train_test.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/preprocessing_text.JPG)
+
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
 
 
