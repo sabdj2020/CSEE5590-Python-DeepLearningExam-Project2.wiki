@@ -9,10 +9,9 @@ We only loaded the related columns from  both files as in the followings.
 Loading the train dataset:
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/load_data_1.JPG)
 
-Loading the test dataset:
+Loading the test dataset and cleaning the reviews in both train and test dataset:
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/load_data_2.JPG)
 
-Cleaning the reviews in both train and test dataset:
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/load_data_3.JPG)
 
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
