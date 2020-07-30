@@ -117,6 +117,8 @@ We used a plain CNN model without dropping out features.
 
 [Video Link](https://youtu.be/bhYd8LG3ncA)
 
+[Video Link](https://youtu.be/iLakLJLP0mw)
+
 ### Import Libraries
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/exam2/documentation/1.JPG)
 
