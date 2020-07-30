@@ -1,5 +1,23 @@
 Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 
+## Contributors
+1. Name: Mehmet Acikgoz 
+
+   Class Id: 1
+
+2. Name: Coltyn Gatton
+
+   Class Id: 14
+
+3. Name: Giovanni Hawver
+
+   Class Id: 002
+
+4. Name: Sabrina Djeddi
+
+   Class Id: 10
+
+***
 # Question #1:
 
 ## Task:  Implement text classification on the review’s sentiment dataset using CNN model.
