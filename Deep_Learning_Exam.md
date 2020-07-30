@@ -38,6 +38,17 @@ We used a plain CNN model without dropping out features.
 
 
 ### c. What techniques you can apply to fix overfitting model
+   We can use the following techniques to overcome overfitting.
+   * Cross-validation (K-fold cross validation)
+   * Train with more data
+   * Early stopping (mostly in deep learning model)
+   * Regularization: Regularization refers to a broad range of techniques for artificially forcing your model to be simpler.
+       * The method will depend on the type of learner you’re using. 
+       * For example, you could prune a decision tree, 
+       * use dropout on a neural network, 
+       * or add a penalty parameter to the cost function in regression
+* Ensembling
+
 
 ![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_WithDropOut.JPG)
 
