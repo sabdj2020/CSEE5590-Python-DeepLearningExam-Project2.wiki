@@ -233,6 +233,10 @@ step4: Here is the model used for both PCA adn autoencoding
 Unfortunately, I could not get this model to run properly on my PC. Whenever I would run it on both programs it would get stuck on epoch one batch 2. I am not sure if this was a PC problem or I problem with my model. I am assuming that it is the latter. Sorry, for the incompleteness.
 
 
+## References:
+* https://www.kaggle.com/nafisur/keras-models-lstm-cnn-gru-bidirectional-glove 
+* https://www.kaggle.com/antmarakis/cnn-baseline-model
+
 
 
 
