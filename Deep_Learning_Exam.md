@@ -94,6 +94,8 @@ We used a plain CNN model without dropping out features.
 
 ## Task: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlines to train a text generation language model which can be used to generate News Headlines a.Pass a sample headline or word to the model and predict the generated headline.
 
+Video Link:https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1833b825-0bab-4b0f-82d0-ac08003f3d5c
+
 
 Step1: Combine the article datasets
 
