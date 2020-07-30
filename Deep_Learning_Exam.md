@@ -22,6 +22,11 @@ Since we do have target values in the train dataset, we need to create another d
 
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
 
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_NoDropOut.JPG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/CNN_Model_1.PNG)
+
+![](https://github.com/sabdj2020/CSEE5590-Python-DeepLearningExam-Project2/blob/master/question1/Documentation/History_Model_1.JPG)
 
 
 ### b. Plot loss of the model and report if you see any overfitting problem
