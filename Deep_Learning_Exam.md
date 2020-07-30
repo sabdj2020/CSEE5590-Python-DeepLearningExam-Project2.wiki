@@ -3,8 +3,15 @@ Welcome to the CSEE5590-Python-DeepLearningExam-Project2 wiki!
 # Question #1:
 
 ## Task:  Implement text classification on the review’s sentiment dataset using CNN model.
+After we import the necessary libraries, we load the dataset. The dataset used in the question are train and test dataset. 
+We only loaded the related columns from  both files as in the followings.
+
+
 
 ### a. Include Embedding layer in the design of your models and report if that leads to a better performance
+
+
+
 ### b. Plot loss of the model and report if you see any overfitting problem
 ### c. What techniques you can apply to fix overfitting model
 
